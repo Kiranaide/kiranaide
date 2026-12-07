@@ -1,4 +1,4 @@
-<img width="320" height="240" alt="nice" src="https://github.com/user-attachments/assets/4d309713-8a71-4210-8f11-996c05449bc4" />
+<img alt="here's some rickroll for you" src="https://github.com/user-attachments/assets/4d309713-8a71-4210-8f11-996c05449bc4" width="100%" >
 
 <!-- ## Hi there 👋 -->
 
