@@ -1,3 +1,4 @@
+<img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/a091bb2b-13fe-47dc-b78d-adede54249fb" />
 <!-- ## Hi there 👋 -->
 
 <!--
